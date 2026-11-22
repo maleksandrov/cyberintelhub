@@ -1,0 +1,21 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Dashboard → New → Blueprint → pick this repo. Render builds and deploys on every push to main.
+services:
+  - type: web
+    name: cyberintelhub
+    runtime: node
+    plan: free
+    branch: main
+    buildCommand: npm ci --omit=dev
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: BASE_URL          # e.g. https://cyberintelhub.onrender.com (your public URL, used in canonical links + sitemap)
+        sync: false
+      - key: CONTACT_EMAIL     # shown for takedown / advertising requests
+        sync: false
+      - key: PUBLIC_MODE       # "1" = shorter snippets, no publisher images, no manual refresh
+        value: "0"

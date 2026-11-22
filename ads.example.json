@@ -1,0 +1,22 @@
+{
+  "enabled": true,
+  "contact": "ads@example.com",
+  "slots": {
+    "leaderboard": [
+      {
+        "id": "example-leaderboard",
+        "sponsor": "Example Security Co.",
+        "title": "Find exploitable bugs before attackers do",
+        "text": "Continuous attack-surface monitoring for your external assets.",
+        "image": "/ads/example-banner.png",
+        "url": "https://example.com/?ref=cyberintelhub",
+        "cta": "Learn more",
+        "start": "2026-01-01",
+        "end": "2026-12-31"
+      }
+    ],
+    "sidebar": [],
+    "infeed": [],
+    "footer": []
+  }
+}
