@@ -13,8 +13,8 @@ services:
     envVars:
       - key: NODE_VERSION
         value: "22"
-      - key: BASE_URL          # e.g. https://cyberintelhub.onrender.com (your public URL, used in canonical links + sitemap)
-        sync: false
+      - key: BASE_URL          # public URL, used in canonical links + sitemap
+        value: https://cyberintelhub.eu
       - key: CONTACT_EMAIL     # shown for takedown / advertising requests
         sync: false
       - key: PUBLIC_MODE       # "1" = shorter snippets, no publisher images, no manual refresh
